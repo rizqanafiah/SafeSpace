@@ -1,0 +1,235 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* SafeSpace Design System - Empathetic, Safe, Calming */
+
+@layer base {
+  :root {
+    /* Core backgrounds */
+    --background: 220 30% 98%;
+    --foreground: 222 47% 11%;
+
+    /* Card surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Primary - Navy Blue (Trust, Safety) */
+    --primary: 222 47% 25%;
+    --primary-foreground: 210 40% 98%;
+
+    /* Secondary - Soft Lavender (Calm, Empathy) */
+    --secondary: 250 50% 95%;
+    --secondary-foreground: 250 40% 30%;
+
+    /* Muted */
+    --muted: 220 20% 94%;
+    --muted-foreground: 220 10% 45%;
+
+    /* Accent - Soft Teal (Hope, Growth) */
+    --accent: 174 50% 90%;
+    --accent-foreground: 174 60% 25%;
+
+    /* Destructive */
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Success - Soft Green */
+    --success: 142 50% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning - Warm Amber */
+    --warning: 38 90% 55%;
+    --warning-foreground: 38 90% 15%;
+
+    /* Info - Calm Blue */
+    --info: 200 80% 50%;
+    --info-foreground: 0 0% 100%;
+
+    /* Borders & Inputs */
+    --border: 220 20% 88%;
+    --input: 220 20% 88%;
+    --ring: 250 50% 60%;
+
+    /* Radius - Soft, Rounded */
+    --radius: 1rem;
+
+    /* Custom SafeSpace tokens */
+    --safespace-lavender: 250 50% 92%;
+    --safespace-navy: 222 47% 25%;
+    --safespace-navy-light: 222 40% 35%;
+    --safespace-teal: 174 50% 45%;
+    --safespace-cream: 40 30% 96%;
+    --safespace-rose: 350 60% 92%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(250 50% 95%) 0%, hsl(220 30% 98%) 50%, hsl(174 50% 95%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(250 30% 99%) 100%);
+    --gradient-nav: linear-gradient(180deg, hsl(0 0% 100% / 0.95) 0%, hsl(0 0% 100% / 0.9) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(222 47% 25% / 0.08);
+    --shadow-card: 0 8px 30px -8px hsl(222 47% 25% / 0.1);
+    --shadow-elevated: 0 12px 40px -12px hsl(222 47% 25% / 0.15);
+    --shadow-glow: 0 0 30px hsl(250 50% 60% / 0.15);
+
+    /* Sidebar */
+    --sidebar-background: 222 47% 25%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 250 50% 70%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 40% 30%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 222 40% 35%;
+    --sidebar-ring: 250 50% 60%;
+  }
+
+  .dark {
+    --background: 222 47% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 250 50% 70%;
+    --primary-foreground: 222 47% 11%;
+
+    --secondary: 222 40% 18%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 222 40% 18%;
+    --muted-foreground: 220 15% 60%;
+
+    --accent: 174 40% 20%;
+    --accent-foreground: 174 50% 80%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 50% 35%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 222 40% 20%;
+    --input: 222 40% 20%;
+    --ring: 250 50% 60%;
+
+    --sidebar-background: 222 47% 6%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 250 50% 70%;
+    --sidebar-primary-foreground: 222 47% 11%;
+    --sidebar-accent: 222 40% 15%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 222 40% 15%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .gradient-nav {
+    background: var(--gradient-nav);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .safespace-lavender {
+    background-color: hsl(var(--safespace-lavender));
+  }
+
+  .safespace-rose {
+    background-color: hsl(var(--safespace-rose));
+  }
+
+  .safespace-cream {
+    background-color: hsl(var(--safespace-cream));
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--safespace-navy-light)) 100%);
+  }
+
+  /* Animations */
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes pulse-soft {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+
+  @keyframes slide-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  .animate-float {
+    animation: float 4s ease-in-out infinite;
+  }
+
+  .animate-pulse-soft {
+    animation: pulse-soft 3s ease-in-out infinite;
+  }
+
+  .animate-slide-up {
+    animation: slide-up 0.6s ease-out forwards;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.4s ease-out forwards;
+  }
+
+  .animation-delay-100 { animation-delay: 0.1s; }
+  .animation-delay-200 { animation-delay: 0.2s; }
+  .animation-delay-300 { animation-delay: 0.3s; }
+  .animation-delay-400 { animation-delay: 0.4s; }
+}
